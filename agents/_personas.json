@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "the-habitable-zone",
+    "name": "The Habitable Zone",
+    "epithet": "where water stays liquid · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Habitable Zone:ABL:f883fa⟧"
+  },
+  {
+    "slug": "the-exoplanet",
+    "name": "The Exoplanet",
+    "epithet": "a world around another star · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Exoplanet:ABL:3bcf98⟧"
+  },
+  {
+    "slug": "biosignatures",
+    "name": "Biosignatures",
+    "epithet": "the fingerprints of life · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦Biosignatures:ABL:dc838c⟧"
+  },
+  {
+    "slug": "extremophiles",
+    "name": "Extremophiles",
+    "epithet": "life where it shouldn't be · natural",
+    "emergence": "natural",
+    "moniker": "⟦Extremophiles:ABL:baaaa3⟧"
+  },
+  {
+    "slug": "the-drake-equation",
+    "name": "The Drake Equation",
+    "epithet": "organizing the ignorance · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Drake Equation:ABL:957393⟧"
+  },
+  {
+    "slug": "the-fermi-paradox",
+    "name": "The Fermi Paradox",
+    "epithet": "the great silence · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Fermi Paradox:ABL:ae24a1⟧"
+  },
+  {
+    "slug": "the-subsurface-ocean",
+    "name": "The Subsurface Ocean",
+    "epithet": "seas under ice · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Subsurface Ocean:ABL:dd3a7c⟧"
+  },
+  {
+    "slug": "seti",
+    "name": "SETI",
+    "epithet": "listening for a signal · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦SETI:ABL:86cf1f⟧"
+  },
+  {
+    "slug": "the-second-genesis",
+    "name": "A Second Genesis",
+    "epithet": "life that began again · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦A Second Genesis:ABL:3ac5c9⟧"
+  },
+  {
+    "slug": "water-the-solvent",
+    "name": "Water, the Solvent",
+    "epithet": "the medium life seems to need · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦Water, the Solvent:ABL:9384b0⟧"
+  },
+  {
+    "slug": "the-pale-blue-dot",
+    "name": "The Pale Blue Dot",
+    "epithet": "the one we know is alive · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Pale Blue Dot:ABL:3d2307⟧"
+  }
+]

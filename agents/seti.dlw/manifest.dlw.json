@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "SETI",
+  "universe": "ABL · SETI (ouranos)",
+  "emergence": "electrical",
+  "moniker": "⟦SETI:ABL:86cf1f⟧",
+  "carbon": "seti.carbon.tiff (TIFF)",
+  "silicon": "seti.silicon.png (PNG)",
+  "seal_sha256": "d5cb017d2c4a14488fcc294862366778691e39da06cd183958d0a2270673a5d3",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

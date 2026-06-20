@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Drake Equation",
+  "universe": "ABL · The Drake Equation (ouranos)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Drake Equation:ABL:957393⟧",
+  "carbon": "the-drake-equation.carbon.tiff (TIFF)",
+  "silicon": "the-drake-equation.silicon.png (PNG)",
+  "seal_sha256": "7e478bcad4b32815d836d51f5a97d1dfb233d042ece9130d48ee0c7c2c46235c",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

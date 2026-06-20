@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Subsurface Ocean",
+  "universe": "ABL · The Subsurface Ocean (ouranos)",
+  "emergence": "natural",
+  "moniker": "⟦The Subsurface Ocean:ABL:dd3a7c⟧",
+  "carbon": "the-subsurface-ocean.carbon.tiff (TIFF)",
+  "silicon": "the-subsurface-ocean.silicon.png (PNG)",
+  "seal_sha256": "9fafe311f0749fe5096e9a88f9f9e25e33f87d53bae0f07e1d9ff4986d37ef96",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Exoplanet",
+  "universe": "ABL · The Exoplanet (ouranos)",
+  "emergence": "natural",
+  "moniker": "⟦The Exoplanet:ABL:3bcf98⟧",
+  "carbon": "the-exoplanet.carbon.tiff (TIFF)",
+  "silicon": "the-exoplanet.silicon.png (PNG)",
+  "seal_sha256": "68644fb1b6c4468c6c36501b2a2c8b69fba0b61d1fe047fa4daae8a438490aad",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Habitable Zone",
+  "universe": "ABL · The Habitable Zone (ouranos)",
+  "emergence": "natural",
+  "moniker": "⟦The Habitable Zone:ABL:f883fa⟧",
+  "carbon": "the-habitable-zone.carbon.tiff (TIFF)",
+  "silicon": "the-habitable-zone.silicon.png (PNG)",
+  "seal_sha256": "c3f89ea849c7d666d0bc3d153cc731085d3d812f8df74a1e59cc02ed2e95c0b9",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

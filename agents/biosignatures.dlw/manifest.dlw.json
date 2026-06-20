@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Biosignatures",
+  "universe": "ABL · Biosignatures (ouranos)",
+  "emergence": "electrical",
+  "moniker": "⟦Biosignatures:ABL:dc838c⟧",
+  "carbon": "biosignatures.carbon.tiff (TIFF)",
+  "silicon": "biosignatures.silicon.png (PNG)",
+  "seal_sha256": "b0d845ed81666b6544759ac1bb432094b922105b07873700392177feccd41c19",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

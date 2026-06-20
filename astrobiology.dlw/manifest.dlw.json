@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "ASTROBIOLOGY",
+  "universe": "ABL · ASTROBIOLOGY (ouranos · the heavens)",
+  "emergence": "",
+  "moniker": "⟦ASTROBIOLOGY:ABL:827468⟧",
+  "carbon": "astrobiology.carbon.tiff (TIFF)",
+  "silicon": "astrobiology.silicon.png (PNG)",
+  "seal_sha256": "bcba23c62cdb5d06c0afcae09b667e1815808b6ee6109b873e873ee873b96a75",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

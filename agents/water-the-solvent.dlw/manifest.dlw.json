@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Water, the Solvent",
+  "universe": "ABL · Water, the Solvent (ouranos)",
+  "emergence": "electrical",
+  "moniker": "⟦Water, the Solvent:ABL:9384b0⟧",
+  "carbon": "water-the-solvent.carbon.tiff (TIFF)",
+  "silicon": "water-the-solvent.silicon.png (PNG)",
+  "seal_sha256": "bc41e011e1add7d71d7339f936cd1a7214f05093a687703ad1e39f88b3866d91",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 814
 slug  : astrobiology
-seal  : bcba23c62cdb5d06c0afcae09b667e1815808b6ee6109b873e873ee873b96a75
-prev  : 13600a2b3cc58f958a773f44c9f79e5110dfd8c2474d21086a85adffd63f80a6
-link  : 87ba5ba4c8a9a53d418a7ee15e639ddcf958cc849a4c65511180c912597dbd57
-head  : f7444724835fd968bd2eac85811f9fa823a18d20a57907b4fade8d96b70b5409
+seal  : 283c2c91c2a96d8cb14a9ddd0a135c0f0968e8cec8e928181c808b937dc7ddcd
+prev  : e2f8a59eefc0196fc65bd7a725d8d87374a5d1e602a993a0991776f73a8f9c59
+link  : 7fae934920fcdd80e07db0a21433055a923b419acebd5121463e47b4a195d418
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
